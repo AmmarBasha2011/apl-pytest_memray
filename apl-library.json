@@ -1,20 +1,20 @@
 {
-  "name": "pytest_memray",
-  "package": "pytest-memray",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_memray — مكتبة pytest_memray للغة APL للغة APL",
-  "description": "مكتبة pytest_memray للغة APL. كلمات عربية للغة APL تلف حزمة pytest_memray.",
-  "entry": "pytest_memray_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-memray"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_memray"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_memray"
+ "name": "pytest_memray",
+ "package": "pytest-memray",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_memray للغة APL",
+ "description": "مكتبة pytest_memray للغة APL. كلمات عربية للغة APL تلف حزمة pytest_memray.",
+ "entry": "pytest_memray_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-memray"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_memray"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_memray"
 }
